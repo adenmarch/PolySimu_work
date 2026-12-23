@@ -1,0 +1,2 @@
+# PolySimu_work
+arxiv或者nature、science、macromolecules等与高分子模拟、simulation、有限元仿真、粘结跨尺度仿真、颗粒力学仿真等内容相关的科学期刊文献
