@@ -1,30 +1,127 @@
 {
+  "schema_version": 2,
   "updated": "2026-12-23",
-  "ids": [
-    "arxiv:2612.23253",
-    "doi:10.1021/acs.macromol.6c01615",
-    "arxiv:2612.32588",
-    "arxiv:2612.12907",
-    "doi:10.1039/d5sm00518c",
-    "doi:10.1021/acs.macromol.6c02499",
-    "doi:10.1038/s41467-026-80714-2",
-    "arxiv:2612.35321",
-    "arxiv:2612.24137",
-    "arxiv:2612.11261",
-    "arxiv:2612.35663",
-    "arxiv:2612.28812",
-    "arxiv:2612.33452",
-    "arxiv:2612.13408",
-    "doi:10.1103/yhmm-fwgy",
-    "doi:10.1021/acs.macromol.6c02407",
-    "arxiv:2612.03540",
-    "arxiv:2612.18741",
-    "arxiv:2612.23573",
-    "doi:10.1021/acs.macromol.6c02358",
-    "doi:10.1038/s41467-026-81257-2",
-    "doi:10.1021/acs.macromol.6c02780",
-    "doi:10.1021/acs.macromol.6c02694",
-    "doi:10.1021/acs.macromol.6c02391",
-    "arxiv:2612.19022"
+  "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
+  "items": [
+    {
+      "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology–mechanics map of disordered polymer networks",
+      "ids": ["arxiv:2612.23253"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "3D-Nets as Network Models to Unravel the Relationship between Cyclic Topology and Macroscopic Mechanics in Polymer Networks",
+      "ids": ["doi:10.1021/acs.macromol.6c01615"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Large compression of elastomers between frictional surfaces: A reduced-order model and inverse characterization",
+      "ids": ["arxiv:2612.32588"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "The origin of high adherence in PSA foam tapes",
+      "ids": ["arxiv:2612.12907", "doi:10.1039/d5sm00518c"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Multi-scale Molecular Dynamics Simulation Strategy for Facilitating Material Development: Modified Natural Rubber–Lignin Composites as a Case Study",
+      "ids": ["doi:10.1021/acs.macromol.6c02499"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
+      "ids": ["doi:10.1038/s41467-026-80714-2"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
+      "ids": ["arxiv:2612.35321"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions",
+      "ids": ["arxiv:2612.24137"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites",
+      "ids": ["arxiv:2612.11261"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Machine Learning-Assisted Design of Self-Complementary Metasurfaces for Enhanced Mechanical Retention",
+      "ids": ["arxiv:2612.35663"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Discovering internal states for multi-scale constitutive modelling of granular materials",
+      "ids": ["arxiv:2612.28812"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Emergent equilibrium in the force statistics of quasi-static granular packings",
+      "ids": ["arxiv:2612.33452"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Tortuosity scaling in graphite electrodes predicted by a combined FEM and EIS workflow",
+      "ids": ["arxiv:2612.13408"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Enhanced Viscous Adhesion Using Deformable Structure",
+      "ids": ["doi:10.1103/yhmm-fwgy"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Exploring Causal Relationships in Elastomeric Fracture",
+      "ids": ["doi:10.1021/acs.macromol.6c02407"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Computational models for the adhesion of bio-inspired fibrillar arrays with defects",
+      "ids": ["arxiv:2612.03540"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
+      "ids": ["arxiv:2612.18741"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Flow-induced crystallization and molecular-weight fractionation in elongational flow of an entangled polydisperse polyethylene melt",
+      "ids": ["arxiv:2612.23573"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Ion-State-Dependent Confinement and Transport in Hydrogel Electrolytes",
+      "ids": ["doi:10.1021/acs.macromol.6c02358"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage",
+      "ids": ["doi:10.1038/s41467-026-81257-2"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Inimer-Driven Architecture: A Platform for Functional Polymer Networks with Tunable Toughness",
+      "ids": ["doi:10.1021/acs.macromol.6c02780"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Highly Stressed Double-Network Gels Exhibit Positive Energy Elasticity",
+      "ids": ["doi:10.1021/acs.macromol.6c02694"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Polymer–Surface Interactions and Direct Surface Contact Govern Selective Polymer Replacement in Silica Nanopores",
+      "ids": ["doi:10.1021/acs.macromol.6c02391"],
+      "first_reported": "2026-12-23"
+    },
+    {
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "ids": ["arxiv:2612.19022"],
+      "first_reported": "2026-12-23"
+    }
   ]
 }
