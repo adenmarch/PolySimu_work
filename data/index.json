@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "latest": "2026-12-23",
+  "timezone": "Asia/Shanghai",
+  "issues": [
+    {
+      "issue": 1,
+      "date": "2026-12-23",
+      "title": "从网络拓扑到接触与黏附：高分子跨尺度力学建模的可迁移方法",
+      "path": "reports/2026-12-23.md",
+      "highlights": 6,
+      "extended": 12,
+      "briefs": 6
+    }
+  ]
+}
