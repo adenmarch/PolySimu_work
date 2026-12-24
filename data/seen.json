@@ -1,127 +1,309 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
       "title": "Topology-Aware Neural Graph Operator (TANGO): Learning the topology–mechanics map of disordered polymer networks",
-      "ids": ["arxiv:2612.23253"],
+      "ids": [
+        "arxiv:2612.23253"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "3D-Nets as Network Models to Unravel the Relationship between Cyclic Topology and Macroscopic Mechanics in Polymer Networks",
-      "ids": ["doi:10.1021/acs.macromol.6c01615"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c01615"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Large compression of elastomers between frictional surfaces: A reduced-order model and inverse characterization",
-      "ids": ["arxiv:2612.32588"],
+      "ids": [
+        "arxiv:2612.32588"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "The origin of high adherence in PSA foam tapes",
-      "ids": ["arxiv:2612.12907", "doi:10.1039/d5sm00518c"],
+      "ids": [
+        "arxiv:2612.12907",
+        "doi:10.1039/d5sm00518c"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Multi-scale Molecular Dynamics Simulation Strategy for Facilitating Material Development: Modified Natural Rubber–Lignin Composites as a Case Study",
-      "ids": ["doi:10.1021/acs.macromol.6c02499"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02499"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
-      "ids": ["doi:10.1038/s41467-026-80714-2"],
+      "ids": [
+        "doi:10.1038/s41467-026-80714-2"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Loop-linear graft blend improves the mechanical properties of polymer nanocomposites",
-      "ids": ["arxiv:2612.35321"],
+      "ids": [
+        "arxiv:2612.35321"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Discovering conditioned inelastic neural materials by finite element model updating: Designing hydrogels with desired mechanical functions",
-      "ids": ["arxiv:2612.24137"],
+      "ids": [
+        "arxiv:2612.24137"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "A differentiable, coupled finite-strain homogenisation framework for magnetorheological elastomer composites",
-      "ids": ["arxiv:2612.11261"],
+      "ids": [
+        "arxiv:2612.11261"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Machine Learning-Assisted Design of Self-Complementary Metasurfaces for Enhanced Mechanical Retention",
-      "ids": ["arxiv:2612.35663"],
+      "ids": [
+        "arxiv:2612.35663"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Discovering internal states for multi-scale constitutive modelling of granular materials",
-      "ids": ["arxiv:2612.28812"],
+      "ids": [
+        "arxiv:2612.28812"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Emergent equilibrium in the force statistics of quasi-static granular packings",
-      "ids": ["arxiv:2612.33452"],
+      "ids": [
+        "arxiv:2612.33452"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Tortuosity scaling in graphite electrodes predicted by a combined FEM and EIS workflow",
-      "ids": ["arxiv:2612.13408"],
+      "ids": [
+        "arxiv:2612.13408"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Enhanced Viscous Adhesion Using Deformable Structure",
-      "ids": ["doi:10.1103/yhmm-fwgy"],
+      "ids": [
+        "doi:10.1103/yhmm-fwgy"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Exploring Causal Relationships in Elastomeric Fracture",
-      "ids": ["doi:10.1021/acs.macromol.6c02407"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02407"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Computational models for the adhesion of bio-inspired fibrillar arrays with defects",
-      "ids": ["arxiv:2612.03540"],
+      "ids": [
+        "arxiv:2612.03540"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Nonlinear Multiscale Spectral Generalized Finite Element Method with Applications to Aerospace Composites",
-      "ids": ["arxiv:2612.18741"],
+      "ids": [
+        "arxiv:2612.18741"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Flow-induced crystallization and molecular-weight fractionation in elongational flow of an entangled polydisperse polyethylene melt",
-      "ids": ["arxiv:2612.23573"],
+      "ids": [
+        "arxiv:2612.23573"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Ion-State-Dependent Confinement and Transport in Hydrogel Electrolytes",
-      "ids": ["doi:10.1021/acs.macromol.6c02358"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02358"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Conformation-Induced Dipole Polarization Engineering in Polyimides for High-Temperature Electrostatic Energy Storage",
-      "ids": ["doi:10.1038/s41467-026-81257-2"],
+      "ids": [
+        "doi:10.1038/s41467-026-81257-2"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Inimer-Driven Architecture: A Platform for Functional Polymer Networks with Tunable Toughness",
-      "ids": ["doi:10.1021/acs.macromol.6c02780"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02780"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Highly Stressed Double-Network Gels Exhibit Positive Energy Elasticity",
-      "ids": ["doi:10.1021/acs.macromol.6c02694"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02694"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "Polymer–Surface Interactions and Direct Surface Contact Govern Selective Polymer Replacement in Silica Nanopores",
-      "ids": ["doi:10.1021/acs.macromol.6c02391"],
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02391"
+      ],
       "first_reported": "2026-12-23"
     },
     {
       "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-      "ids": ["arxiv:2612.19022"],
+      "ids": [
+        "arxiv:2612.19022"
+      ],
       "first_reported": "2026-12-23"
+    },
+    {
+      "title": "Chain Entanglement and Supramolecular Effect Engineered Smart Ionic Polyurethanes for Strong and Reversible Underwater Adhesion",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02385"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Single-Molecule Tracking of Polymer Diffusion in Entangled Systems with Ultra-highly Filled Nanoparticles",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02036"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Minimal nonlocal theory of history-dependent granular flows",
+      "ids": [
+        "doi:10.1103/hqy8-cb28"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "A Continuum Model for Complex Secondary Flows in Dense Granular Media",
+      "ids": [
+        "arxiv:2612.37859"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Shear-induced collective shape oscillations in dense soft suspensions",
+      "ids": [
+        "doi:10.1103/hgtd-rnd8"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Measurement of elastohydrodynamic adhesion in normal lubrication",
+      "ids": [
+        "arxiv:2612.37401"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "A network-based framework for inclusion-driven mechanical strengthening in particulate gels",
+      "ids": [
+        "arxiv:2612.37257"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Imprecise patch placement frustrates ring closure and fluidizes tetrahedral patchy-colloid networks",
+      "ids": [
+        "arxiv:2612.36885"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Dynamic Mechanics of Single-Polymer Chains Under Forced Sinusoidal Oscillation",
+      "ids": [
+        "arxiv:2612.36536"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Shape Matters: Effects of Molecular Weight Distribution on Phase Selection in Disperse Diblock Copolymers",
+      "ids": [
+        "arxiv:2612.37498"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Accelerating Equilibration: Parallel prefetching for particle-swap Monte Carlo simulations on GPUs",
+      "ids": [
+        "arxiv:2612.36384"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Modified-Exponential \"Optimal Waveforms\" (MEOWs): Mimicking true steady planar extensional flows in shear across materials by solving the inverse problem",
+      "ids": [
+        "arxiv:2612.36138"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Aging of an Athermal System: Space-Time Cluster Analysis of Spatiotemporal Relaxation Events",
+      "ids": [
+        "arxiv:2612.38232"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Dynamics of Entangled Polymer Rings in Ring-Linear Blends Combining Rheology and Neutron Spin Echo Spectroscopy",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02227"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Lower critical solution temperature and closed-loop phase behavior in nonassociating fully symmetric multicomponent polymer systems",
+      "ids": [
+        "doi:10.1103/ty1w-7byx"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "An isogeometric boundary element-finite element coupling for carbon nanotube-based electromechanical switches",
+      "ids": [
+        "arxiv:2612.37359"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Low-frequency vortex pairs as topological markers of nonphononic dynamics in amorphous active granular matter",
+      "ids": [
+        "doi:10.1103/yyb4-w2z6"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "DRAFT-Solver: Dynamic spaRse Attention via node draFTing",
+      "ids": [
+        "arxiv:2612.36698"
+      ],
+      "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Tailoring Amorphous Heterogeneity for Simultaneously Enhanced Stretchability, Strength, and Heat Distortion Resistance of Polycarbonate Glass",
+      "ids": [
+        "doi:10.1021/acsami.6c21526"
+      ],
+      "first_reported": "2026-12-24"
     }
   ]
 }

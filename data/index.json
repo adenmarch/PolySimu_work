@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-23",
+  "latest": "2026-12-24",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 2,
+      "date": "2026-12-24",
+      "title": "从水下黏附到颗粒流：界面动力学、超填充扩散与历史依赖",
+      "path": "reports/2026-12-24.md",
+      "highlights": 6,
+      "extended": 10,
+      "briefs": 3
+    },
     {
       "issue": 1,
       "date": "2026-12-23",
