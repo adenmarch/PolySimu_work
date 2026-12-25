@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-24",
+  "latest": "2026-12-25",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 3,
+      "date": "2026-12-25",
+      "title": "从单链断裂统计到孔隙输运闭合：网络力学、颗粒堆积与多尺度计算",
+      "path": "reports/2026-12-25.md",
+      "highlights": 6,
+      "extended": 10,
+      "briefs": 2
+    },
     {
       "issue": 2,
       "date": "2026-12-24",

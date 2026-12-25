@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -304,6 +304,133 @@
         "doi:10.1021/acsami.6c21526"
       ],
       "first_reported": "2026-12-24"
+    },
+    {
+      "title": "Stretch at Rupture of Phantom Networks Described by Constrained Fluctuation",
+      "ids": [
+        "arxiv:2612.40100"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Transport closures for charged porous materials",
+      "ids": [
+        "arxiv:2612.41062"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Tuning Segmental Cooperative Rearrangement of Polymers by Dynamic Bond Exchange: The Interplay of Transesterification Catalyst",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02084"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Equilibrium distribution of the liquid phase in an unsaturated granular material",
+      "ids": [
+        "doi:10.1103/qpq3-8zqw"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Order-to-disorder crossover in stacks of sequentially deposited tortuous rods",
+      "ids": [
+        "arxiv:2612.41056"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "An Event-based Interpretation of the Strain Driven Kovacs Effect in Disordered Materials",
+      "ids": [
+        "arxiv:2612.40744"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Confinement-Dependent Photodimerization and Cleavage of Coumarin in Bulk Polymer Networks",
+      "ids": [
+        "arxiv:2612.39966"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "A zoned non-stationary cross-correlated random field for stochastic phase-field fracture of surface-weakened brittle materials",
+      "ids": [
+        "arxiv:2612.39246"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Optimization-free high-order three-scale randomized neural network method for dynamic heat conduction simulation of hierarchically composite structures",
+      "ids": [
+        "arxiv:2612.38299"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade",
+      "ids": [
+        "arxiv:2612.41036"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Polydispersity sets the yield threshold as activity carries it from glass to jamming",
+      "ids": [
+        "arxiv:2612.39700"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Step-strain relaxation by thermal avalanches in a mesoscale model of an amorphous solid and the Kovacs effect",
+      "ids": [
+        "arxiv:2612.39561"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Simultaneous optical and homogeneous mechanical interrogation of multi-scale structure in complex fluids",
+      "ids": [
+        "arxiv:2612.41319"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Post-polymerization Modification of Ultra-high Molecular Weight Vinyl Polymers",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c03241"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Enhanced Ion Transport in Ethylene Glycol-Functionalized Membranes via Pre-polymerization Metal Templating",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02208"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Mass-induced Mpemba effect in a polymer-bead system",
+      "ids": [
+        "doi:10.1103/2y4f-5nj4",
+        "arxiv:2607.15266"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Mapping Order in Semicrystalline Polymers Using Machine Learning of Nanobeam Electron Diffraction",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c02017"
+      ],
+      "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Rate-Enabled Access to Restabilized States through Sequential Bifurcations",
+      "ids": [
+        "arxiv:2612.38384"
+      ],
+      "first_reported": "2026-12-25"
     }
   ]
 }
