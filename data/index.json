@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 4,
+      "date": "2026-12-26",
+      "title": "仿真自动化与可信加速：从网格生成、降阶模型到不确定性量化",
+      "path": "reports/2026-12-26.md",
+      "highlights": 5,
+      "extended": 5,
+      "briefs": 0
+    },
     {
       "issue": 3,
       "date": "2026-12-25",

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -431,6 +431,76 @@
         "arxiv:2612.38384"
       ],
       "first_reported": "2026-12-25"
+    },
+    {
+      "title": "Accelerated Modeling of Elastic Lattice Structures using Discontinuous Galerkin Domain Decomposition Reduced Order Models",
+      "ids": [
+        "arxiv:2612.40828"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Agentic System for Auditable Geometry Repair, Defeaturing, and Mesh Generation for Finite Element Analysis",
+      "ids": [
+        "arxiv:2612.40126"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Dynamic Stochastic Finite Elements for Multivariate Material and Loading Uncertainty Using Time-Dependent Polynomial Chaos in Tensor-Train Format",
+      "ids": [
+        "arxiv:2612.40342"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+      "ids": [
+        "arxiv:2612.41086"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Elastic constants of multi-component EAM alloys from single-trajectory stress fluctuations",
+      "ids": [
+        "arxiv:2612.40667"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Structure-preserving scheme of a multi-component electro-hydro-thermodynamic model: energy stability, mass conservation, and hyperplane-link preservation",
+      "ids": [
+        "arxiv:2612.40428"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Multiscale geometric learning of metal-organic frameworks using metal-centered metric magnitude",
+      "ids": [
+        "arxiv:2612.40517"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "When does a Cu-Zr glass start to remember its cooling rate? A temperature-resolved machine-learning test",
+      "ids": [
+        "arxiv:2612.40197"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Commutative algebra decodes the structural origins of gas adsorption and diffusion in porous materials",
+      "ids": [
+        "arxiv:2612.40482"
+      ],
+      "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Strong space-time maximum-norm convergence of finite element approximations to the stochastic Allen-Cahn equation driven by space-time white noise",
+      "ids": [
+        "arxiv:2612.40973"
+      ],
+      "first_reported": "2026-12-26"
     }
   ]
 }
