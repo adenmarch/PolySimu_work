@@ -39,5 +39,6 @@
       "extended": 12,
       "briefs": 6
     }
-  ]
+  ],
+  "knowledge_base": "knowledge/README.md"
 }
