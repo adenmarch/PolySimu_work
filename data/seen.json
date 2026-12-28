@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -501,6 +501,35 @@
         "arxiv:2612.40973"
       ],
       "first_reported": "2026-12-26"
+    },
+    {
+      "title": "Probing Polymer and CO2 Dynamics in a Triptycene-Containing Fluorinated Aryl Ether Polymer Membrane by Solid-State Nuclear Magnetic Resonance Spectroscopy and Relaxometry",
+      "ids": [
+        "doi:10.1021/acs.macromol.6c01775"
+      ],
+      "first_reported": "2026-12-28"
+    },
+    {
+      "title": "Multiscale Investigation of Electrode and Interfacial Evolution During the Linear Decay Stage of Commercial Graphite/LiFePO4 Batteries",
+      "ids": [
+        "doi:10.1002/adsu.70777"
+      ],
+      "first_reported": "2026-12-28"
+    },
+    {
+      "title": "AI-Based Segmentation of 3D X-Ray Computed Tomography Scans of Fiber-Reinforced Polymer Composites Using nnU-Net: Qualitative and Quantitative Evaluation Across Synthetic and Experimental Datasets",
+      "ids": [
+        "doi:10.1002/adem.71522"
+      ],
+      "first_reported": "2026-12-28"
+    },
+    {
+      "title": "Convergence Analysis of Positivity-Preserving Finite Difference Scheme for the Flory-Huggins-Cahn-Hilliard Equation with Dynamical Boundary Condition",
+      "ids": [
+        "doi:10.4208/csiam-am.26-254945",
+        "arxiv:2511.02298"
+      ],
+      "first_reported": "2026-12-28"
     }
   ]
 }

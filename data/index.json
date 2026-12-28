@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-26",
+  "latest": "2026-12-28",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 5,
+      "date": "2026-12-28",
+      "title": "从 CO₂ 吸附下的链段动力学到电极、复合材料的多尺度表征",
+      "path": "reports/2026-12-28.md",
+      "highlights": 4,
+      "extended": 0,
+      "briefs": 0
+    },
     {
       "issue": 4,
       "date": "2026-12-26",
