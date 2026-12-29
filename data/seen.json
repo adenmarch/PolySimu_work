@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -530,6 +530,13 @@
         "arxiv:2511.02298"
       ],
       "first_reported": "2026-12-28"
+    },
+    {
+      "title": "Alicyclic Sulfonated Polybenzimidazole Proton Exchange Membranes for Balanced Chain Packing and Phosphoric Acid Retention",
+      "ids": [
+        "doi:10.1021/acsapm.6c04883"
+      ],
+      "first_reported": "2026-12-29"
     }
   ]
 }

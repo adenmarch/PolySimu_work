@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-28",
+  "latest": "2026-12-29",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 6,
+      "date": "2026-12-29",
+      "title": "磷酸掺杂高温质子交换膜中的链堆积与主链动力学",
+      "path": "reports/2026-12-29.md",
+      "highlights": 1,
+      "extended": 0,
+      "briefs": 0
+    },
     {
       "issue": 5,
       "date": "2026-12-28",
