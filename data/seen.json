@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -537,6 +537,104 @@
         "doi:10.1021/acsapm.6c04883"
       ],
       "first_reported": "2026-12-29"
+    },
+    {
+      "title": "Modelling deformable particles in the discrete element method: A critical review and perspectives",
+      "ids": [
+        "arxiv:2612.43847"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "The enriched spectral discrete element method: a variational framework for deformable particle systems",
+      "ids": [
+        "arxiv:2612.43844"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Equilibrium conformations of ring-type polymers in dilute solutions",
+      "ids": [
+        "arxiv:2612.44247"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Energy-stable discretisations for viscoelastic Cahn--Hilliard--Navier--Stokes models with unmatched densities and coupled elastic energies",
+      "ids": [
+        "arxiv:2612.43884"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Engineering softness and anisotropy in fiber-reinforced composites: From fabrication to modeling",
+      "ids": [
+        "arxiv:2612.43657"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "A Unified Multi-Material Structure-to-Property Framework: An Adaptive and Transferable Machine Learning Approach",
+      "ids": [
+        "arxiv:2612.44679"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Rapid Prediction of Stiffness, Strength, and Failure Modes for Stretch-Dominated Mechanical Metamaterials",
+      "ids": [
+        "arxiv:2612.43677"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Adhesion of rough surfaces and Burgers equation: exact results, bounds and the loss of stickiness",
+      "ids": [
+        "arxiv:2612.44478"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Contact of rough solids beyond the hard wall: pressure, gap and adhesion from a Burgers equation",
+      "ids": [
+        "arxiv:2612.42990"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Endorsing and extending the Kolmogorov approach to randomly rough contacts: distributions and spatial correlations of gap, stress, and displacement",
+      "ids": [
+        "arxiv:2612.43834"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Rheology and condensed matter aspects of mechanochemical reactions by ball-milling",
+      "ids": [
+        "arxiv:2612.44134"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Falling grains feel the local order of obstacles, not their hyperuniformity",
+      "ids": [
+        "arxiv:2612.44895"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Fusing DG-FEM Array Programs into Mega-kernels: An Automatic Code Generation Approach",
+      "ids": [
+        "arxiv:2612.42996"
+      ],
+      "first_reported": "2026-12-30"
+    },
+    {
+      "title": "A Fourier neural operator for molecular electron density prediction on variable domains",
+      "ids": [
+        "arxiv:2612.43777"
+      ],
+      "first_reported": "2026-12-30"
     }
   ]
 }

@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-29",
+  "latest": "2026-12-30",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 7,
+      "date": "2026-12-30",
+      "title": "颗粒、接触与相场——可变形颗粒、粗糙界面与多尺度力学的可解释建模",
+      "path": "reports/2026-12-30.md",
+      "highlights": 5,
+      "extended": 9,
+      "briefs": 0
+    },
     {
       "issue": 6,
       "date": "2026-12-29",
