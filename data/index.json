@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 8,
+      "date": "2026-12-31",
+      "title": "多尺度与数据驱动——粗粒化模型、橡胶弹性、聚合反应–扩散与硫化控制",
+      "path": "reports/2026-12-31.md",
+      "highlights": 6,
+      "extended": 6,
+      "briefs": 0
+    },
     {
       "issue": 7,
       "date": "2026-12-30",

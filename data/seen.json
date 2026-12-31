@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -635,6 +635,90 @@
         "arxiv:2612.43777"
       ],
       "first_reported": "2026-12-30"
+    },
+    {
+      "title": "Universal coarse-grained models with equivariant tensor embeddings",
+      "ids": [
+        "arxiv:2612.46201"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "High-Performance 3D Monte Carlo Reaction-Diffusion Simulation of Oligomeric Radicals in Multi-Layer Concentric Polymer Latex Particles",
+      "ids": [
+        "arxiv:2612.47145"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "A Tensorial Data-Driven Approach for Damage-Induced Anisotropy",
+      "ids": [
+        "arxiv:2612.46138"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Thermoelastic Mayer's Relation: Exact Isobaric-to-Isochoric Transformation in Rubber Elasticity",
+      "ids": [
+        "arxiv:2612.46891"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
+      "ids": [
+        "arxiv:2612.46237"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Time-optimal control of a rubber curing model",
+      "ids": [
+        "arxiv:2612.47108"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "EMBRACE: Reformulating tensor coupling in equivariant interatomic potentials for efficient atomistic simulations",
+      "ids": [
+        "arxiv:2612.46233"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Adaptive operator inference via transport of learned dynamics across evolving subspaces",
+      "ids": [
+        "arxiv:2612.45835"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Active Learning of Macromolecular Free-Energy Landscapes",
+      "ids": [
+        "arxiv:2612.46449"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "The material-time description of physical aging",
+      "ids": [
+        "arxiv:2612.46360"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "What single-cell mechanics can constriction rheometry read? Identifiability theory and pore-geometry design",
+      "ids": [
+        "arxiv:2612.47011"
+      ],
+      "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Transport of a droplet enclosing active particles",
+      "ids": [
+        "arxiv:2612.47090"
+      ],
+      "first_reported": "2026-12-31"
     }
   ]
 }
