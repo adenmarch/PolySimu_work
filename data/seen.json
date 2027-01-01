@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -719,6 +719,104 @@
         "arxiv:2612.47090"
       ],
       "first_reported": "2026-12-31"
+    },
+    {
+      "title": "Local-Environment Rouse Model for Copolymer Relaxation",
+      "ids": [
+        "arxiv:2612.49584"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Regularising Coulomb Friction in the Discrete Element Method: A Constitutive Synthesis of Tangential Compliance, Viscous Damping and Stored-Energy Admissibility",
+      "ids": [
+        "arxiv:2612.49540"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+      "ids": [
+        "arxiv:2612.49561"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Impact dynamics of particle suspension droplets on nonwetting surfaces: a mesoscopic study",
+      "ids": [
+        "arxiv:2612.48784"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Conformation and Dynamics of Semiflexible Gaussian Chains with Finite-Range Nonreciprocal Interactions",
+      "ids": [
+        "arxiv:2612.48415"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Dead-load planar stress structural stability in incompressible hyperelasticity: surprising in-plane wrinkling in planar tension",
+      "ids": [
+        "arxiv:2612.49510"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Squeezing flow in a poroelastic medium between a rigid particle and a plane",
+      "ids": [
+        "arxiv:2612.49258"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Dynamic Multicontinuum Homogenization for Two-Phase Reactive Flow in Porous Media",
+      "ids": [
+        "arxiv:2612.49374"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "DeepONet-based robust topology optimization under uncertainty",
+      "ids": [
+        "arxiv:2612.47875"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Computational Design of Visuotactile Lattices",
+      "ids": [
+        "arxiv:2612.47772"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Pressure-induced deformation of leaf-inspired cellular bilayers",
+      "ids": [
+        "arxiv:2612.48694"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Distinct transport dynamics and ring-like deposition of chemically patterned nanoparticles in evaporating droplets",
+      "ids": [
+        "arxiv:2612.49559"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Directional attenuation of mechanism fields in quadrilateral kirigami",
+      "ids": [
+        "arxiv:2612.48470"
+      ],
+      "first_reported": "2027-01-01"
+    },
+    {
+      "title": "Finite electrohydrodynamic deformation of drops with viscous interfaces",
+      "ids": [
+        "arxiv:2612.47793"
+      ],
+      "first_reported": "2027-01-01"
     }
   ]
 }

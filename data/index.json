@@ -1,8 +1,17 @@
 {
   "schema_version": 1,
-  "latest": "2026-12-31",
+  "latest": "2027-01-01",
   "timezone": "Asia/Shanghai",
   "issues": [
+    {
+      "issue": 9,
+      "date": "2027-01-01",
+      "title": "从链的局部环境到颗粒接触——聚合物动力学、DEM 摩擦与数据驱动本构",
+      "path": "reports/2027-01-01.md",
+      "highlights": 6,
+      "extended": 8,
+      "briefs": 0
+    },
     {
       "issue": 8,
       "date": "2026-12-31",
