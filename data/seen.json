@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "policy": "Only newly discovered papers may be added. Match by normalized title, arXiv base id (no version suffix) and lower-case DOI. Treat arXiv preprint and journal version of the same work as one item and report it only once.",
   "items": [
     {
@@ -817,6 +817,55 @@
         "arxiv:2612.47793"
       ],
       "first_reported": "2027-01-01"
+    },
+    {
+      "title": "The mathematics of jamming: A tutorial",
+      "ids": [
+        "arxiv:2612.50994"
+      ],
+      "first_reported": "2027-01-02"
+    },
+    {
+      "title": "Stages and features of the transient rise of a single bubble in a viscoelastic liquid",
+      "ids": [
+        "arxiv:2612.50752"
+      ],
+      "first_reported": "2027-01-02"
+    },
+    {
+      "title": "Scale-to-scale alignment of vorticity and strain rate in turbulence of dilute polymer solutions at high Deborah number",
+      "ids": [
+        "arxiv:2612.50081"
+      ],
+      "first_reported": "2027-01-02"
+    },
+    {
+      "title": "AI-Based, Hybrid and Classical PDE Solvers for Porous-Media Flow in Petroleum Engineering: A Critical Systematic Review with Verified Case Studies",
+      "ids": [
+        "arxiv:2612.51069"
+      ],
+      "first_reported": "2027-01-02"
+    },
+    {
+      "title": "A honeycomb with rotating disks that approaches its constituent's full shear modulus at zero bulk modulus",
+      "ids": [
+        "arxiv:2612.50202"
+      ],
+      "first_reported": "2027-01-02"
+    },
+    {
+      "title": "An Adaptive Finite Volume Method for Explicitly Resolved Multiphysics Transport in Heterogeneous Media",
+      "ids": [
+        "arxiv:2612.51132"
+      ],
+      "first_reported": "2027-01-02"
+    },
+    {
+      "title": "Derived rigid bodies in global-coordinate multibody DAEs: hybrid relative-coordinate embedding and single-sweep analytical RNEA linearization",
+      "ids": [
+        "arxiv:2612.51133"
+      ],
+      "first_reported": "2027-01-02"
     }
   ]
 }
